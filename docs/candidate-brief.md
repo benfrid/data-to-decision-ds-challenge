@@ -2,29 +2,33 @@
 
 ## How this assignment works
 
-Pick one of the three scenarios below and solve it end to end in about 5 hours. You decide
-the plan, the success criteria and the scope.
+Pick one of the three scenarios below and solve it end to end. You decide the plan, the
+success criteria and the scope.
+
+This is not a timed test. Scope your solution so that it could realistically be completed
+in about 5 hours of effort. Treat 5 hours as guidance on how much to take on, not a limit;
+we are not timing you.
 
 Each scenario is a short business story built on a public Kaggle dataset. The stories are
 deliberately open: there is no single right answer, and you will not be able to build
-everything. We want to see how you frame the problem, check the data, choose an approach,
-and take it from analysis to something a team of about 30 people could use.
+everything. We are interested in how you approach the problem and the choices you make
+along the way.
 
-You will present your work to a panel of technical experts in round 3. Expect questions on
-any decision you made.
+You will need to submit your work prior to the next round, and present your work in about 10mins during the next round.
 
-## Ground rules and time budget
+## Ground rules and scoping
 
-Work on one scenario only, and plan for roughly 5 hours. The split below is a suggestion;
-shift time wherever you think it earns the most, and say so in your presentation.
+Work on one scenario only. As a rough guide, the effort below adds up to about 5 hours.
+The split is a suggestion to help you judge scope, not a schedule. Shift effort wherever
+you think it earns the most, and say so in your presentation.
 
-| Phase | Suggested time |
+| Phase | Rough effort |
 | --- | --- |
 | Business understanding and problem framing | 40 min |
 | Data exploration and quality checks | 55 min |
 | Modelling, optimisation or recommender logic | 90 min |
 | Dummy dashboard with what-if scenarios | 55 min |
-| Cloud pipeline design or stub | 30 min |
+| Cloud pipeline design or simple working example | 30 min |
 | Preparing the presentation | 30 min |
 
 - The story leaves gaps on purpose. Make reasonable assumptions and write them down.
@@ -33,8 +37,8 @@ shift time wherever you think it earns the most, and say so in your presentation
 - You may bring in outside data or references if you justify why.
 - Polish is not the goal. A rough dashboard that supports a good decision beats a pretty
   one that does not.
-- Anything you did not have time to build belongs in your presentation as a next step,
-  with how you would do it.
+- Anything you left out to keep the scope realistic belongs in your presentation as a
+  next step, with how you would do it.
 
 ## What to deliver (all scenarios)
 
@@ -42,15 +46,14 @@ shift time wherever you think it earns the most, and say so in your presentation
    success (business and model measures), and your assumptions.
 2. **Data assessment.** What you found in the data, including problems, and how you
    handled each.
-3. **Working prototype.** The model, optimiser or recommender, with an honest evaluation
+3. **Working prototype.** The model, optimiser or recommender, with an  evaluation
    of how well it works and where it does not.
 4. **Dummy dashboard.** A simple interface for about 30 users that supports what-if
-   scenarios. Any tool is fine (Streamlit, Dash, Power BI, a notebook with widgets, a
-   static mock-up).
+   scenarios. Any tool is fine.
 5. **Cloud pipeline.** How this would run in production: data, training, inference,
    monitoring, access and rough cost. Amazon SageMaker is preferred; an equivalent cloud
-   service is acceptable if you explain the choice. A design document or a runnable stub
-   is enough.
+   service is acceptable if you explain the choice. A design document, or a simple
+   working example of the pipeline, is enough.
 6. **End-to-end presentation.** From business understanding and problem formulation to
    productionisation, in slides, HTML or any tool you like.
 
@@ -108,17 +111,15 @@ you, and how far the forecasts can be trusted.
 
 Dataset: [Video Game Sales](https://www.kaggle.com/datasets/gregorut/videogamesales)
 
-## Submission and round-3 presentation
+## Submission and next round presentation
 
-Send your work before round 3 as a single folder or repository containing:
+Send your work before the next as a single folder or repository containing:
 
 - Code and notebooks, with a README that lists your assumptions and how to run everything.
 - The dashboard or a recording or screenshots of it.
-- Your pipeline design or stub, including an architecture diagram.
+- Your pipeline design or simple working example, including an architecture diagram.
 - Your presentation file.
 
-In round 3, present your approach end to end to a panel of technical experts, then take
-questions. The panel will probe your framing, your data checks, your modelling choices and
-your production design.
+In the next round, present your summary and key takeaways in about 10minuts.
 
-Submission deadline and presentation length: to be confirmed by the recruiter.
+Submission deadline: to be confirmed by the recruiter.

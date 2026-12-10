@@ -18,4 +18,4 @@ kaggle datasets download -d colabsss/university-hr-allocation-dataset --unzip -p
 ```
 
 See [`docs/candidate-brief.md`](../../docs/candidate-brief.md) for the deliverables,
-time budget and ground rules that apply to every scenario.
+scoping guidance and ground rules that apply to every scenario.

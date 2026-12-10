@@ -18,4 +18,4 @@ kaggle datasets download -d ka66ledata/project-management-risk-raw --unzip -p sc
 ```
 
 See [`docs/candidate-brief.md`](../../docs/candidate-brief.md) for the deliverables,
-time budget and ground rules that apply to every scenario.
+scoping guidance and ground rules that apply to every scenario.

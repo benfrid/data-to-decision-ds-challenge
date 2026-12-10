@@ -1,6 +1,6 @@
 # My submission
 
-Optional template. Replace the prompts with your own notes, or use your own structure.
+This is only for reference and you do not have to strictly follow the below template. Feel free to choose your format and structure.
 
 **Chosen scenario:** (A / B / C)
 
