@@ -57,63 +57,17 @@ you think it earns the most, and say so in your presentation.
 6. **End-to-end presentation.** From business understanding and problem formulation to
    productionisation, in slides, HTML or any tool you like.
 
-## Scenario A: Should we take on this project?
+## Scenarios
 
-You are the head of the project management office (PMO) at an IT services firm. A client
-has asked the firm to take on a new project, and leadership must decide within two weeks
-whether to accept it and on what terms. The firm's teams are already stretched, and people
-shared across projects mean that a new commitment can raise the risk of projects already
-under way.
+Choose one. Each scenario folder has the full story, the dataset link and how to get the data.
 
-Build a decision-support tool for the roughly 30 project managers and leaders involved. It
-should help them judge the risk of the new project under different team sizes and
-timelines, understand what accepting it would do to the existing portfolio, and test
-what-if options before deciding.
-
-Decide for yourself what "risk" means here, what counts as an unacceptable impact on
-existing projects, and how much you can trust the numbers your tool produces.
-
-Dataset: [Project Management Risk Raw](https://www.kaggle.com/datasets/ka66ledata/project-management-risk-raw)
-
-## Scenario B: Staffing a new interdisciplinary course
-
-You run a university in India and want to launch a new one-year course in Artificial
-General Intelligence (AGI). The course must combine skills from several disciplines, such
-as mathematics, robotics and biotechnology. Some departments, mathematics in particular,
-supply faculty to many programmes and may already carry a heavy workload.
-
-Design a recommender system that allocates people to the new course without a major impact
-on existing courses. The university's leadership and department heads, about 30 people,
-will use it. They need to see who is recommended and why, and to run what-if scenarios, for
-example changing the course's skill mix, its duration or the number of faculty available,
-to see the effect on both the new course and existing teaching.
-
-The course is fictional. Check any assumption you make about workload, skills or
-availability against the data, and decide yourself how to measure "major impact" on
-existing courses.
-
-Dataset: [University HR Allocation Dataset](https://www.kaggle.com/datasets/colabsss/university-hr-allocation-dataset/data)
-
-## Scenario C: Planning next year's game slate
-
-You are a data scientist at a mid-size video game publisher. Next year's budget is fixed,
-and the portfolio team must decide which genres to back, on which platforms, and which
-regions to prioritise. The head of strategy wants a recommendation grounded in the
-company's market history, not instinct.
-
-Build a planning tool for the roughly 30 people in the portfolio, marketing and regional
-teams. It should forecast demand by genre, platform and region, recommend where to place
-the budget, and let users run what-if scenarios, for example shifting spend from one region
-to another or dropping a platform.
-
-Decide yourself how to define a good recommendation, what the data can and cannot tell
-you, and how far the forecasts can be trusted.
-
-Dataset: [Video Game Sales](https://www.kaggle.com/datasets/gregorut/videogamesales)
+- [Scenario A: Should we take on this project?](../scenarios/a-project-intake/README.md)
+- [Scenario B: Staffing a new interdisciplinary course](../scenarios/b-course-staffing/README.md)
+- [Scenario C: Planning next year's game slate](../scenarios/c-game-slate/README.md)
 
 ## Submission and next round presentation
 
-Send your work before the next as a single folder or repository containing:
+Send your work before the next round as a single folder or repository containing:
 
 - Code and notebooks, with a README that lists your assumptions and how to run everything.
 - The dashboard or a recording or screenshots of it.
