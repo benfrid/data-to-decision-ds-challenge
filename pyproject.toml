@@ -1,0 +1,20 @@
+[project]
+name = "data-to-decision-ds-challenge"
+version = "0.1.0"
+description = "A scenario-based, end-to-end data science challenge"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "plotly>=5.24",
+    "streamlit>=1.40",
+    "jupyterlab>=4.2",
+]
+
+[project.optional-dependencies]
+# Optional extras: install only what your approach needs, e.g. `uv sync --extra optimize`
+optimize = ["ortools>=9.10", "pulp>=2.9"]
+aws = ["boto3>=1.35", "sagemaker>=2.230"]
