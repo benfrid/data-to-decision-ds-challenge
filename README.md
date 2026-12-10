@@ -35,20 +35,20 @@ Use the template in [`submission/`](submission/) for your written notes if it he
 This repo uses [uv](https://docs.astral.sh/uv/) to manage Python.
 
 ```bash
-uv sync                      # base dependencies
-uv sync --extra optimize     # optional: OR-Tools, PuLP
-uv sync --extra aws          # optional: boto3, SageMaker SDK
-uv run jupyter lab           # notebooks
-uv run streamlit run <your_app>.py
+uv sync                          # base dependencies
+uv sync --extra optimize         # optional: OR-Tools, PuLP
+uv sync --extra aws              # optional: boto3, SageMaker SDK
+uv run <your_command>            # run any command in the project environment
+uv add <package>                 # add any other library you need
 ```
 
-You are free to use other tools and add or remove dependencies. Download your chosen
-dataset into that scenario's `data/` folder (see the scenario README). Data files are
-git-ignored.
+Use scripts, notebooks or any other tools you like, and add or remove dependencies as
+needed. Download your chosen dataset into that scenario's `data/` folder (see the
+scenario README). Data files are git-ignored.
 
 ## Submitting
 
-Send a single folder or repository containing your code and notebooks,
+Send a single folder or repository containing your code,
 a README with your assumptions and run instructions, the dashboard (or a recording or
 screenshots), your pipeline design with an architecture diagram, and your presentation.
 

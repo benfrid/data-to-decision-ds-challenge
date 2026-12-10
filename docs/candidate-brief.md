@@ -69,7 +69,7 @@ Choose one. Each scenario folder has the full story, the dataset link and how to
 
 Send your work before the next round as a single folder or repository containing:
 
-- Code and notebooks, with a README that lists your assumptions and how to run everything.
+- Your code, with a README that lists your assumptions and how to run everything.
 - The dashboard or a recording or screenshots of it.
 - Your pipeline design or simple working example, including an architecture diagram.
 - Your presentation file.

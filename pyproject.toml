@@ -10,8 +10,6 @@ dependencies = [
     "scikit-learn>=1.5",
     "matplotlib>=3.9",
     "plotly>=5.24",
-    "streamlit>=1.40",
-    "jupyterlab>=4.2",
 ]
 
 [project.optional-dependencies]
