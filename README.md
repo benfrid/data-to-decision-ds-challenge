@@ -3,7 +3,7 @@
 Pick **one** of three business scenarios and solve it end to end. You decide the plan,
 the success criteria and the scope.
 
-Takes approximately 5hours to complete. Treat it as guidance on how much to take on, not a limit.
+Takes approximately 5hours to complete. Treat it as a guidance on how much to take on, not a limit.
 
 The scenarios are deliberately open. There is no single right answer, and you will not be
 able to build everything. We are interested in how you approach the problem and the
