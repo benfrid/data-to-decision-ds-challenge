@@ -30,6 +30,15 @@ Read the full brief in [`docs/candidate-brief.md`](docs/candidate-brief.md).
 
 Use the template in [`submission/`](submission/) for your written notes if it helps.
 
+## Use of AI tools
+
+You are allowed to use AI tools such as Claude, Gemini and GPT for any part of this
+assignment. If you use them, **share your conversation history with those tools** as part
+of your submission. Export the conversations or include share links (make sure the links
+open for reviewers), for example in an `ai-conversations/` folder. Include the history from
+coding assistants and agents too. Remove any passwords, API keys or personal information
+before sharing.
+
 ## Getting started
 
 This repo uses [uv](https://docs.astral.sh/uv/) to manage Python.
@@ -50,7 +59,8 @@ scenario README). Data files are git-ignored.
 
 Send a single folder or repository containing your code,
 a README with your assumptions and run instructions, the dashboard (or a recording or
-screenshots), your pipeline design with an architecture diagram, and your presentation.
+screenshots), your pipeline design with an architecture diagram, your presentation, and your
+AI conversation history if you used AI tools.
 
 Submission deadline: to be confirmed by the recruiter.
 

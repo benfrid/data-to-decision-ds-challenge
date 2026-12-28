@@ -25,5 +25,9 @@ Architecture diagram and notes: data, training, inference, monitoring, access, c
 ## 7. Next steps
 What you would do with more time.
 
+## AI tools used
+Which tools you used (such as Claude, Gemini or GPT), what for, and where to find the
+conversation history. AI tools are allowed; sharing the history is required if you use them.
+
 ## How to run
 Commands to reproduce your results.

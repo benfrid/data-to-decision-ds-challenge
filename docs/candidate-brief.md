@@ -40,6 +40,15 @@ you think it earns the most, and say so in your presentation.
 - Anything you left out to keep the scope realistic belongs in your presentation as a
   next step, with how you would do it.
 
+## Use of AI tools
+
+You are allowed to use AI tools such as Claude, Gemini and GPT for any part of this
+assignment. If you use them, **share your conversation history with those tools** as part
+of your submission. Export the conversations or include share links (make sure the links
+open for reviewers), for example in an `ai-conversations/` folder. Include the history from
+coding assistants and agents too. Remove any passwords, API keys or personal information
+before sharing.
+
 ## What to deliver (all scenarios)
 
 1. **Problem framing.** The business context, who uses the result, how you will judge
@@ -73,6 +82,7 @@ Send your work before the next round as a single folder or repository containing
 - The dashboard or a recording or screenshots of it.
 - Your pipeline design or simple working example, including an architecture diagram.
 - Your presentation file.
+- Your conversation history with any AI tools you used.
 
 In the next round, present your summary and key takeaways in about 10minuts.
 

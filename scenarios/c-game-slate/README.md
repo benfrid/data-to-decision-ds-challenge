@@ -8,6 +8,13 @@ Decide yourself how to define a good recommendation, what the data can and canno
 
 Dataset: [Video Game Sales](https://www.kaggle.com/datasets/gregorut/videogamesales)
 
+## Use of AI tools
+
+You are allowed to use AI tools such as Claude, Gemini and GPT for any part of this
+assignment. If you use them, **share your conversation history with those tools** as part
+of your submission. See the
+[candidate brief](../../docs/candidate-brief.md#use-of-ai-tools) for how to share it.
+
 ## Getting the data
 
 Download the dataset from the Kaggle page above into this scenario's `data/` folder

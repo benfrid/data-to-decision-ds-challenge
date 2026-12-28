@@ -8,6 +8,13 @@ The course is fictional. Check any assumption you make about workload, skills or
 
 Dataset: [University HR Allocation Dataset](https://www.kaggle.com/datasets/colabsss/university-hr-allocation-dataset/data)
 
+## Use of AI tools
+
+You are allowed to use AI tools such as Claude, Gemini and GPT for any part of this
+assignment. If you use them, **share your conversation history with those tools** as part
+of your submission. See the
+[candidate brief](../../docs/candidate-brief.md#use-of-ai-tools) for how to share it.
+
 ## Getting the data
 
 Download the dataset from the Kaggle page above into this scenario's `data/` folder
